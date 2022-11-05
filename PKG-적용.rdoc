@@ -24,5 +24,15 @@ CLI] DUMP-PKG:NEWPT,20.1.0,DB,,BKUP_DB_KT_MME_XX_MMC_20.1.0.tar,NO;
   cp -p DB0000_00004301.pld   /storage/pkg/sw2/db/DB0000_00004301.pld 
   cp -p DB0000_00004303.pld   /storage/pkg/sw2/db/DB0000_00004303.pld  
 
+cd /storage/pkg/sw2/db      
+cp -p DB0000_00004101.pld    /storage/pkg/sw1/db/DB0000_00004101.pld
+cp -p DB0000_00004103.pld    /storage/pkg/sw1/db/DB0000_00004103.pld
+cp -p DB0000_00004109.pld    /storage/pkg/sw1/db/DB0000_00004109.pld
+cp -p DB0000_00004255.pld    /storage/pkg/sw1/db/DB0000_00004255.pld
+cp -p DB0000_00004259.pld   /storage/pkg/sw1/db/DB0000_00004259.pld 
+cp -p DB0000_00004300.pld   /storage/pkg/sw1/db/DB0000_00004300.pld 
+cp -p DB0000_00004301.pld   /storage/pkg/sw1/db/DB0000_00004301.pld 
+cp -p DB0000_00004303.pld   /storage/pkg/sw1/db/DB0000_00004303.pld
+
 CLI] COPY-PKG;
 CLI] INIT-NEW-PKG:OS, CLR;
