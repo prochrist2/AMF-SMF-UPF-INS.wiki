@@ -1,4 +1,4 @@
-LTE AMF: 9.5.0 PKG로 INS 이후 20.1.0 PKG 적용 이후 22C로 적용
+LTE AMF: 9.5.0 PKG로 INS 이후 20.1.0 PKG 적용 이후 21.A.0 PKG 적용 이후 22C로 적용
 
 SMF: 22C PKG 로 INS
 
