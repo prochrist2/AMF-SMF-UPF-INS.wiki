@@ -67,3 +67,7 @@ CLI] INIT-NEW-PKG:OS, CLR;
  Zone Code DB Size 변경에 따른 기존 DB를 삭제해야 함.
  SMS-PFX DB 초기화를 위하여 기존 DB 를 삭제해야 함.
  ACT-DB-EVOL 수행시 에러 발생을 방지하기 위함.
+
+
+
+CLI] DUMP-PKG:NEWPT,22.C.0,DB,,BKUP_DB_SOJG_AMF41_SS_MMC_22.C.0_20230811000549.tar,NO;
