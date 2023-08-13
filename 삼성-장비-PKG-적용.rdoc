@@ -44,3 +44,26 @@ CLI] DUMP-PKG:NEWPT,21.A.0,DB,,BKUP_DB_SOJG_AMF04_MMC_21.A.0_20220129004947.tar,
 CLI] COPY-PKG;
 
 CLI] INIT-NEW-PKG:OS, CLR;
+
+
+
+ ## NSA_AMF, LTE_AMF 22C PKG 적용 시 참고사항
+
+ 1. FILE LIST 확인한다
+ CLI] RTRV-PKG-VER;
+ CUR_PATH = ?
+
+ 현재 SW영역이 SW1일경우 SW1 의 PLD 삭제
+ $ cd /storage/pkg/sw1/db
+ $ rm DB0000_00006240.pld 
+ $ rm DB0000_0000628D.pld
+
+ 현재 SW영역이 SW2일경우 SW2 의 PLD 삭제
+ $ cd /storage/pkg/sw2/db
+ $ rm DB0000_00006240.pld
+ $ rm DB0000_0000628D.pld 
+
+
+ Zone Code DB Size 변경에 따른 기존 DB를 삭제해야 함.
+ SMS-PFX DB 초기화를 위하여 기존 DB 를 삭제해야 함.
+ ACT-DB-EVOL 수행시 에러 발생을 방지하기 위함.
